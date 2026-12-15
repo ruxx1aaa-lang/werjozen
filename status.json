@@ -1,5 +1,5 @@
 {
-  "is_active": true,
+  "is_active": false,
   "latest_version": "2.2.0",
   "download_url": "https://github.com/ruxx1aaa-lang/werjozen/releases/download/v2.2.0/WERJOzen.exe",
   "shutdown_message": "WERJOzen is currently disabled by the developer - contact werjo for more information.",
