@@ -4,7 +4,8 @@
   "download_url": "https://github.com/ruxx1aaa-lang/werjozen/releases/download/v2.2.0/WERJOzen.exe",
   "shutdown_message": "WERJOzen is currently disabled by the developer - contact werjo for more information.",
   "allowed_hwids": [
-    "216236DE7C7D6EE59CDAF351626A609C72E8B4B69B22827EE2FEE733DAE77D0C"
+    "216236DE7C7D6EE59CDAF351626A609C72E8B4B69B22827EE2FEE733DAE77D0C",
+    "749412BA31C985841E6F7BC85E04C833C251D01EED07C8B2A4E78B60AF19F5D5"
   ],
   "banned_hwids": []
 }
