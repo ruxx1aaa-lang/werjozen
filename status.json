@@ -1,5 +1,5 @@
 {
-  "is_active": false,
+  "is_active": true,
   "latest_version": "2.3.0",
   "download_url": "https://github.com/ruxx1aaa-lang/werjozen/releases/download/v2.3.0/WERJOzen.exe",
   "shutdown_message": "Server offline",
