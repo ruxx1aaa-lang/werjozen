@@ -1,8 +1,8 @@
 {
-  "is_active": true,
+  "is_active": false,
   "latest_version": "2.3.0",
   "download_url": "https://github.com/ruxx1aaa-lang/werjozen/releases/download/v2.3.0/WERJOzen.exe",
-  "shutdown_message": "An update will be available soon.",
+  "shutdown_message": "Server offline",
   "allowed_hwids": [
     "B70548BEE0D1C1116F282FB760800D43C724ACC0938BD3D4B23F5653BE477675",
     "AA33E011DE9A6C999F426ED753F820916FFC81F73ACE5918A68A7B67FA7ABA86",
